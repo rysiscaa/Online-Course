@@ -2,8 +2,6 @@
 
 REST API sederhana untuk mengelola data kategori dan kursus online menggunakan Laravel.
 
-**Project ini dibuat untuk memenuhi Tugas Mandiri mata kuliah Pemrograman Web Lanjut.**
-
 ## Teknologi
 
 - PHP
